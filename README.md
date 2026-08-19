@@ -38,6 +38,7 @@ A series that moves data from source to destination efficiently and automaticall
 - [Apache NiFi](https://nifi.apache.org/) - (Apache foundation / Dataflow / Free).
 - [Luigi](https://luigi.readthedocs.io/en/stable/) - (Spotify / Open Source / Free).
 - [Azure Data Factory](https://azure.microsoft.com/en-us/services/data-factory/) - (Azure Cloud / Subscription fee).
+- [Bruin](https://github.com/bruin-data/bruin) - (Bruin Data / Ingestion, SQL & Python transformation, data quality / Open Source / Free).
 
 ### Data Ingestion
 
@@ -48,6 +49,7 @@ A series that moves data from source to destination efficiently and automaticall
 - [Fluentd](https://www.fluentd.org/) - (CNCF foundation / Open Source / Free or License fee).
 - [Datadog](https://www.datadoghq.com/) - (Datadog / Cloud / APM / Subscription fee).
 - [New Relic](https://newrelic.com/) - (New Relic / Cloud / APM / Subscription fee).
+- [ingestr](https://github.com/bruin-data/ingestr) - (Bruin Data / Data Ingestion / Open Source / Free).
 
 ### Data Lake
 
